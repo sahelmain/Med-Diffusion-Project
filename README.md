@@ -49,13 +49,13 @@ This repository contains our group's work for re-implementing and analyzing the 
 
 ### Environment Setup
 ```bash
-conda create -n med-diffusion python=3.10
+conda create -n med-diffusion python=3.12
 conda activate med-diffusion
-conda install pytorch==2.4.0 torchvision==0.19.0 pytorch-cuda=11.8 -c pytorch -c nvidia
-pip install -U xformers --index-url https://download.pytorch.org/whl/cu118
-pip install deepspeed
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
+python -m pip check
 ```
+
+The requirements pair PyTorch 2.14.1 with torchvision 0.29.1. The Linux environment also installs xFormers and DeepSpeed for GPU training. Use a compatible driver and follow the [PyTorch installation matrix](https://pytorch.org/get-started/previous-versions/) if you need a specific CUDA wheel. Other platforms can run the analysis scripts without those training packages.
 
 ## Progress Tracking
 
